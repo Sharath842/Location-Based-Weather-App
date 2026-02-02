@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Weather App</title>
+  <style>
+    body {
+      font-family: Arial;
+      text-align: center;
+      padding: 30px;
+    }
+    #weather {
+      margin-top: 20px;
+    }
+    input {
+      padding: 8px;
+      width: 200px;
+    }
+    button {
+      padding: 8px 15px;
+      margin-left: 10px;
+    }
+    img {
+      height: 60px;
+    }
+  </style>
+</head>
+<body>
+
+  <h2>🌤️ Weather App</h2>
+
+  <input type="text" id="cityInput" placeholder="Enter city name" />
+  <button onclick="getWeather()">Search</button>
+  <button onclick="getLocationWeather()">📍 My Location</button>
+
+  <div id="weather"></div>
+
+  <script src="weather.js"></script>
+</body>
+</html>
